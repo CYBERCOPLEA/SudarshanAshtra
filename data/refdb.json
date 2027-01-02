@@ -1,0 +1,36 @@
+{
+ "built": "2026-12-06",
+ "packs": {
+  "ifsc": {
+   "bytes": 8199901,
+   "date": "2026-12-06",
+   "file": "ifsc-data.gz",
+   "rows": 183214
+  },
+  "ip": {
+   "asn4": 13647,
+   "asn6": 4284,
+   "bytes": 2650112,
+   "city4": 90029,
+   "city6": 105642,
+   "date": "2026-12-01",
+   "file": "ip-data.gz",
+   "rows": 213602
+  },
+  "mob": {
+   "bytes": 55376,
+   "carrier": 3258,
+   "date": "2026-11-16",
+   "file": "mob-data.gz",
+   "landline": 8823,
+   "rows": 14328,
+   "series": 2247
+  },
+  "pin": {
+   "bytes": 56587,
+   "date": "2026-11-16",
+   "file": "pin-data.gz",
+   "rows": 18839
+  }
+ }
+}
